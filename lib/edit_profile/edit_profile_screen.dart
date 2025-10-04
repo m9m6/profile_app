@@ -10,6 +10,7 @@ import '../profile_sections_widgets/profile_screen.dart';
 class EditProfileScreen extends StatelessWidget {
   EditProfileScreen({super.key});
 
+
   List<TextFormFieldModel> itemsList = [
     TextFormFieldModel(
       heading: 'First Name',
